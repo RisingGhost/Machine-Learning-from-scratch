@@ -1,0 +1,57 @@
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ml*.venv/
+MLFS.venv/
+*.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training artifacts
+catboost_info/
+lightning_logs/
+runs/
+wandb/
+mlruns/
+*.tmp
+events.out.tfevents*
+
+# Course platform artifacts
+ACTIVE_TAG_FILES.txt
+
+# Local datasets and generated media
+data/
+**/data/
+*.csv
+*.json
+*.json*.part
+*.parquet
+*.feather
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.avi
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# Small demo media used by ML6 notebook
+!6_Dimensionality_Reduction/reducted_vid/
+!6_Dimensionality_Reduction/reducted_vid/*.mp4
